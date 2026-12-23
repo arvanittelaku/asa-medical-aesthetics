@@ -34,14 +34,14 @@ const u = (id: string, w: number, h?: number) =>
 export const IMG = {
   hero: (w: number) => u('1552693673-1bf958298935', w),
   heroPos: '70% center',
-  about: u('1629198688000-71f23e745b6e', 1200, 1400),
-  services: ['1487412947147-5cebf100ffc2', '1596755389378-c31d21fd1273', '1522337360788-8b13dee7a37e', '1571875257727-256c39da42af'].map((id) => u(id, 1000, 1250)),
+  about: u('1560750588-73207b1ef5b8', 1200, 1400),
+  services: ['1487412947147-5cebf100ffc2', '1596755389378-c31d21fd1273', '1522337360788-8b13dee7a37e', '1612817288484-6f916006741a'].map((id) => u(id, 1000, 1250)),
   gallery: [
     { id: '1570172619644-dfd03ed5d881', tall: true },
-    { id: '1620916566398-39f1143ab7be', tall: false },
-    { id: '1612817288484-6f916006741a', tall: true },
+    { id: '1515377905703-c4788e51af15', tall: false },
+    { id: '1600334089648-b0d9d3028eb2', tall: true },
     { id: '1540555700478-4be289fbecef', tall: false },
-    { id: '1598440947619-2c35fc9aa908', tall: false },
+    { id: '1519824145371-296894a0daa9', tall: false },
     { id: '1616394584738-fc6e612e71b9', tall: true },
   ].map((g) => ({ thumb: u(g.id, 800, g.tall ? 1000 : 560), full: u(g.id, 1800), tall: g.tall })),
 }
@@ -69,7 +69,7 @@ export const T = {
         'Asa Medical Aesthetics është një qendër e estetikës mjekësore në Prishtinë.',
         'Vizitorët e përshkruajnë si një klinikë të bukur e të pastër, me staf të sjellshëm, të vëmendshëm dhe profesional.',
       ],
-      imgAlt: 'Produkte të kujdesit të lëkurës në një ambient të ndritshëm',
+      imgAlt: 'Hapësirë e qetë me bimë dhe dritë natyrale',
       tags: ['Estetikë mjekësore', 'Prishtinë', 'E hënë – E shtunë'],
     },
     services: {
@@ -80,7 +80,7 @@ export const T = {
         { t: 'Botox', d: 'Trajtim estetik për një pamje më të freskët, i kryer në mjedis mjekësor.', alt: 'Fytyrë me grim profesional' },
         { t: 'Trajtime të fytyrës', d: 'Trajtime për kujdesin dhe rifreskimin e lëkurës së fytyrës.', alt: 'Maskë natyrale për fytyrën' },
         { t: 'Konsultim estetik', d: 'Bisedë e personalizuar për qëllimet tuaja dhe trajtimet e përshtatshme.', alt: 'Grua me flokë të gjata para sfondit rozë' },
-        { t: 'Kujdesi për lëkurën', d: 'Këshilla dhe produkte për ta mbajtur lëkurën të shëndetshme mes trajtimeve.', alt: 'Produkte kozmetike të rregulluara me lule' },
+        { t: 'Kujdesi për lëkurën', d: 'Këshilla dhe produkte për ta mbajtur lëkurën të shëndetshme mes trajtimeve.', alt: 'Produkte natyrale për kujdesin e lëkurës' },
       ],
       more: 'Pyetni për trajtimin',
       note: 'Trajtimet e propozuara bazuar në vlerësimet publike. Lista përfundimtare dhe çmimet konfirmohen nga klinika.',
@@ -89,7 +89,7 @@ export const T = {
       kicker: 'Galeria',
       title: 'Elegancë në çdo detaj.',
       note: 'Fotografi ilustruese për këtë propozim. Do të zëvendësohen me fotografi të klinikës.',
-      alts: ['Trajtim i fytyrës me maskë', 'Krem për trup mbi peshqir', 'Produkte natyrale për lëkurën', 'Produkte kozmetike me lule', 'Produkte për kujdesin e lëkurës', 'Trajtim i fytyrës në klinikë'],
+      alts: ['Trajtim i fytyrës me maskë', 'Serum kozmetik me pikatore', 'Trajtim relaksues me gurë', 'Produkte kozmetike me lule', 'Masazh profesional', 'Trajtim i fytyrës në klinikë'],
     },
     reviews: {
       kicker: 'Vlerësimet',
@@ -133,7 +133,7 @@ export const T = {
         'Asa Medical Aesthetics is a medical aesthetics centre in Prishtina.',
         'Visitors describe it as a beautiful, clean clinic with kind, attentive and professional staff.',
       ],
-      imgAlt: 'Skin care products in a bright setting',
+      imgAlt: 'Calm space with plants and natural light',
       tags: ['Medical aesthetics', 'Prishtina', 'Monday – Saturday'],
     },
     services: {
@@ -144,7 +144,7 @@ export const T = {
         { t: 'Botox', d: 'An aesthetic treatment for a fresher look, carried out in a medical setting.', alt: 'Face with professional make-up' },
         { t: 'Facial Treatments', d: 'Treatments to care for and refresh the skin of the face.', alt: 'Natural face mask' },
         { t: 'Aesthetic Consultation', d: 'A personal conversation about your goals and the right treatments for you.', alt: 'Woman with long hair against a pink background' },
-        { t: 'Skin Care', d: 'Advice and products to keep your skin healthy between treatments.', alt: 'Cosmetics arranged with flowers' },
+        { t: 'Skin Care', d: 'Advice and products to keep your skin healthy between treatments.', alt: 'Natural skin care products' },
       ],
       more: 'Ask about this treatment',
       note: 'Proposed treatments based on public reviews. The final list and prices are confirmed by the clinic.',
@@ -153,7 +153,7 @@ export const T = {
       kicker: 'Gallery',
       title: 'Elegance in every detail.',
       note: "Illustrative photography for this proposal. To be replaced with the clinic's own photos.",
-      alts: ['Facial mask treatment', 'Body lotion on a towel', 'Natural skin care products', 'Cosmetics with flowers', 'Skin care products', 'Facial treatment at a clinic'],
+      alts: ['Facial mask treatment', 'Cosmetic serum with a dropper', 'Relaxing hot stone treatment', 'Cosmetics with flowers', 'Professional massage', 'Facial treatment at a clinic'],
     },
     reviews: {
       kicker: 'Reviews',
